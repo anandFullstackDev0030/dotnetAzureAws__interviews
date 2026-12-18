@@ -5,14 +5,12 @@ Screen share and write below code
 Each duplicate value should be returned only once, even if it appears multiple times.
 
 Example:
-
 Input:  { 1, 2, 3, 2, 4, 5, 1 }
-
 Output: { 1, 2 }
+
 using System;
 using System.Collections.Generic;
-using System.Linq;
-				
+using System.Linq;			
 public class Program
 {
 	public static void Main()
@@ -39,8 +37,8 @@ public class Program
 }
 
 3. write output for below program.
-using System;
-					
+
+using System;					
 public class BaseClass
 {
     public virtual void Show()
@@ -53,7 +51,6 @@ public class BaseClass
         Console.WriteLine("Base Greeting");
     }
 }
-
 class DerivedClass : BaseClass
 {
     public override void Show()
@@ -66,7 +63,6 @@ class DerivedClass : BaseClass
         Console.WriteLine("Derived Greeting");
     }
 }
-
 class Program
 {
     static void Main()
