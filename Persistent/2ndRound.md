@@ -105,7 +105,102 @@ Followup questions on overriding program:
 6. Design a system for Railway management system
     There is a Train,Coaches and no of Seats
     Write appropriate Iterface and classess.
+```csharp
+using System;
+using System.Collections.Generic;
+using System.Linq;
 
+// Interface for train operations
+public interface ITrain
+{
+    int GetNumberOfCoaches();
+}
+
+// Interface for coach operations
+public interface ICoach
+{
+    int GetNumberOfSeats();
+}
+
+// Seat class
+public class Seat
+{
+    public int SeatNumber { get; set; }
+    public string SeatType { get; set; }
+    public bool IsBooked { get; set; }
+}
+
+// Coach class
+public class Coach : ICoach
+{
+    public int CoachNumber { get; set; }
+
+    public List<Seat> Seats { get; set; } = new List<Seat>();
+
+    public int GetNumberOfSeats()
+    {
+        return Seats.Count;
+    }
+}
+
+// Train class
+public class Train : ITrain
+{
+    public int TrainNumber { get; set; }
+    public string TrainName { get; set; }
+
+    public List<Coach> Coaches { get; set; } = new List<Coach>();
+
+    public int GetNumberOfCoaches()
+    {
+        return Coaches.Count;
+    }
+}
+
+// Main program
+class Program
+{
+    static void Main()
+    {
+        Train train = new Train
+        {
+            TrainNumber = 12951,
+            TrainName = "Rajdhani Express"
+        };
+
+        Coach coach1 = new Coach { CoachNumber = 1 };
+        Coach coach2 = new Coach { CoachNumber = 2 };
+
+        for (int i = 1; i <= 72; i++)
+        {
+            coach1.Seats.Add(new Seat
+            {
+                SeatNumber = i,
+                SeatType = "Sleeper"
+            });
+        }
+
+        for (int i = 1; i <= 72; i++)
+        {
+            coach2.Seats.Add(new Seat
+            {
+                SeatNumber = i,
+                SeatType = "Sleeper"
+            });
+        }
+
+        train.Coaches.Add(coach1);
+        train.Coaches.Add(coach2);
+
+        Console.WriteLine("Train: " + train.TrainName);
+        Console.WriteLine("Number of Coaches: " +
+                          train.GetNumberOfCoaches());
+
+        Console.WriteLine("Seats in Coach 1: " +
+                          coach1.GetNumberOfSeats());
+    }
+}
+```
 7. Do you have any question?
 I asked about If i get selected what kind of Projects will be working on.
 His ans: It is a B2B online learning platform.
