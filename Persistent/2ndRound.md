@@ -1,4 +1,5 @@
-1. Intro
+# Persistent Round 1 technical 
+**1. Introduce your self**
 Screen share and write below code
 2. Write a method that accepts an array of integers as input and returns all duplicate elements present in the array.
 
@@ -8,6 +9,7 @@ Example:
 Input:  { 1, 2, 3, 2, 4, 5, 1 }
 Output: { 1, 2 }
 
+```csharp
 using System;
 using System.Collections.Generic;
 using System.Linq;			
@@ -35,9 +37,10 @@ public class Program
 		return duplicate.ToList();
 	}
 }
-
+```
+---
 3. write output for below program.
-
+```csharp
 using System;					
 public class BaseClass
 {
@@ -84,9 +87,12 @@ class Program
         obj4.Greet();
     }
 }
+```
 
-Folloup questions:
-    3.1 what is method overriding and method hidding.
+Followup questions on overriding program:
+---
+
+    3.1 what is method overriding and method hidding.\
     3.2 how to hide a method in c#
 
 4. What all design patterns u have used?
