@@ -205,4 +205,8 @@ class Program
 I asked about If i get selected what kind of Projects will be working on.
 His ans: It is a B2B online learning platform.
 
+Prepration for 3rd Round\
+https://chatgpt.com/share/6b250906-a754-83ee-8c93-b86543b26906
+
+
 
